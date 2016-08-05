@@ -47,7 +47,9 @@
             * **Parâmetros**:
                 * chaveAPI - String: Deve ser enviada uma chave de API válida para que seja feita a requisição. Caso a chave esteja expirada ou não seja uma chave válida, irá retornar um objeto JSON contendo um element, com uma mensagem de erro correspondente ao erro.
                 * pedido - String: parâmetro para filtrar um pedido específico pelo número.
-                * status - Long: parâmetros para filtrar pedidos específicos pelo status.
+                * destinatario- String: Cpf ou cpnj do destinatário.
+                * emissaoInicio- String: [DD/MM/AAAA] Filtro por período, retornará todas os pedido a partir da data.
+                * emissaoTermino- String: [DD/MM/AAAA] Filtro por período, retornará todas os pedido até a data.
 
             * **Retorno**: Será retornado um objeto JSON com os seguinte campos:
                  * id - Long: primary key do pedido no banco de dados.
