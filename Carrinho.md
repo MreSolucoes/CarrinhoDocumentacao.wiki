@@ -127,32 +127,13 @@
                 * chaveAPI - String: Deve ser enviada uma chave de API válida para que seja feita a requisição. Caso a chave esteja expirada ou não seja uma chave válida, irá retornar um objeto JSON contendo um element, com uma mensagem de erro correspondente ao erro.
                 * pedido- String: Numero do pedido oferecido pelo erp.
                 * status- String: Novo status do pedido, podendo ser:
-	               inicial : 1001
-	               pago : 1002
-	               faturado : 1003
-	               cancelado : 1004
-	               expedido : 1005
-	               entregue : 1006
+	            * inicial : 1001
+	            * pago : 1002
+	            * faturado : 1003
+	            * cancelado : 1004
+	            * expedido : 1005
+	            * entregue : 1006
 
-
-            * **Retorno**: Será retornado um objeto JSON com os seguinte campos:
-                 * id - Long: primary key do CUpom no banco de dados
-                 * nome - String: Nome do cupom
-                 * cupomValido - Boolean: Referente ao status atual do cupom (true=cupom válido, false=cupom expirado)
-                 * desconto - String: Referente ao valor percentual de desconto concedido pelo cupom.
-                 * dataExpiracao - String: Data referente a data de expiração do cupom (null caso o cupom não expire)
-                 * descricao - String: descrição do cupom determinado.
-                 * mensagemRetorno - String: Mensagem que irá retornar indicando o status do JSON importado. Esta mensagem poderá conter sucesso ou erro, também indicando o erro caso ocorra.
-
-            * JSON
-            > Modelo do JSON de Retorno:
-            
-                      [{"id":2332,
-                        "nome":"Cupom de Teste",
-                        "cupomValido":true,
-                        "dataExpiracao":"30/07/2016",
-                        "descricao":"Descrição de Teste",
-                        "mensagemRetorno":"Registros carregados com sucesso"}]
 ***
     * ### Funções POST
         
