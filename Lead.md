@@ -133,6 +133,8 @@
             * **Parâmetros**:
                 * chaveAPI - String: Deve ser enviada uma chave de API válida para que seja feita a requisição. Caso a chave esteja expirada ou não seja uma chave válida, irá retornar um objeto JSON contendo um element, com uma mensagem de erro correspondente ao erro.
                 * codigo - String: Código da pessoa a ser buscado
+                * cpfCnpj- String: Cpf/cnpj da pessoa a ser buscado.
+                * id- String: id da pessoa no erp a ser buscado
 
             * **Retorno**: Será retornado um objeto JSON com o registro similar ao da função Leads
 
