@@ -50,6 +50,7 @@
                 * destinatario- String: Cpf ou cpnj do destinatário.
                 * emissaoInicio- String: [DD/MM/AAAA] Filtro por período, retornará todas os pedido a partir da data.
                 * emissaoTermino- String: [DD/MM/AAAA] Filtro por período, retornará todas os pedido até a data.
+                * faturado = Boolean: Caso true retorna apenas os pedidos faturados, caso false retorna os pedido não faturados, nulo retorna todos.
 
             * **Retorno**: Será retornado um objeto JSON com os seguinte campos:
                  * id - Long: primary key do pedido no banco de dados.
