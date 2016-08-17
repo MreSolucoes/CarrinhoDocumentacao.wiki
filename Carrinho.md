@@ -164,8 +164,8 @@
                 * **valorVenda (Obrigatório)** - Double: valor total da venda.
                 * mensagemRetorno - String: mensagem que será retornada após a inserção informando se houve sucesso ou erro, e também a causa do erro.
                 * **tipoPagamento (Obrigatório)** - Integer: 
-                    * 3032: Cartão de crédito
-                    * 3033: Boleto
+                    * 3032: Boleto
+                    * 3033: Cartão de crédito
                 * **destinatário (Obrigatório)**: [Pessoa](https://github.com/MreSolucoes/CarrinhoDocumentacao/wiki/Lead) (Objeto identificado no documento referente a lead)
                 * setorVenda - String: caso não seja preenchido, será pego o setor de Venda padrão do sistema.
                 * **prazo (Obrigatório)** - String(dd/mm/aaaa): prazo do pedido.
