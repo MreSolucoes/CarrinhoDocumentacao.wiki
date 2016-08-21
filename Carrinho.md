@@ -51,10 +51,20 @@
                 * emissaoInicio- String: [DD/MM/AAAA] Filtro por período, retornará todas os pedido a partir da data.
                 * emissaoTermino- String: [DD/MM/AAAA] Filtro por período, retornará todas os pedido até a data.
                 * faturado = Boolean: Caso true retorna apenas os pedidos faturados, caso false retorna os pedido não faturados, nulo retorna todos.
+                * status = Integer: Filtra por um determinado status do pedido, sendo eles:
+	            * inicial : 1001
+	            * pago : 1002
+	            * faturado : 1003
+	            * cancelado : 1004
+	            * expedido : 1005
+	            * entregue : 1006
+
 
             * **Retorno**: Será retornado um objeto JSON com os seguinte campos:
                  * id - Long: primary key do pedido no banco de dados.
                  * numero - String: Número correspondente ao pedido no erp.
+                 * numeroNota- String: Número correspondente a nota fiscal no erp.
+                 * danfe- String: Link para download da danfe no erp.
                  * codigoVenda - String: Número correspondente ao contas a receber (Venda) no erp.
                  * totalPedido - Double: valor total do pedido.
                  * desconto - Double: valor total de desconto no pedido.
